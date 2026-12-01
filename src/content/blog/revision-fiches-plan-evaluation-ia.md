@@ -3,6 +3,7 @@ title: "Préparer une évaluation : fiches de révision et plan de révision ave
 description: "Fiches de révision et plan de révision espacée avant une évaluation : 4 prompts copier-coller avec l’IA pour préparer vos élèves sans vous épuiser."
 category: "Évaluer"
 pubDate: 2026-11-20
+updatedDate: 2026-12-01
 ---
 
 L’évaluation approche, la programmation est bouclée, et il reste la même question que chaque période : comment faire réviser les élèves sans improviser une photocopie la veille au soir ? Les fiches de révision et un vrai plan de révision sont la réponse pédagogique éprouvée — mais les concevoir prend du temps, et on les fabrique souvent dans l’urgence, une fois l’évaluation déjà affichée au planning.
@@ -104,3 +105,4 @@ Préparer une évaluation, ce n’est pas seulement concevoir l’épreuve : c�
 - 📊 [Analyser les résultats d’une évaluation avec l’IA](/article/resultats-evaluations-analyse-ia/) — une fois l’évaluation passée, donner du sens aux résultats.
 - 🔍 [L’évaluation diagnostique avec l’IA](/article/evaluation-diagnostique-ia/) — le repérage en début de séquence, le complément logique du diagnostic à mi-parcours.
 - 🎲 [Séance-jeu de révision avec l’IA](/article/escape-game-classe-ia/) — une autre façon de réviser : la classe transformée en énigmes.
+- 🧠 [Cartes mentales construites par les élèves](/article/cartes-mentales-eleves-ia/) — choisir, relier, justifier : réviser en reconstruisant la leçon plutôt qu’en la relisant.

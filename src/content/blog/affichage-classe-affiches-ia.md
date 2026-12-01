@@ -3,6 +3,7 @@ title: "Affichage de classe et affiches pédagogiques avec l'IA : la méthode si
 description: "L'IA rédige le contenu de vos affiches de classe (règles, repères, cartes mentales) : méthode, prompts prêts à l'emploi et limites. Vous gardez la main."
 category: "Préparer"
 pubDate: 2026-11-03
+updatedDate: 2026-12-01
 ---
 
 Les murs d'une classe ne décorent pas seulement : ils enseignent. Une affiche de repères bien placée, un tableau des responsabilités, une carte mentale du moment vécu — l'affichage est un support pédagogique à part entière, consulté en permanence par les élèves. Encore faut-il qu'il soit lisible, à jour et réellement utile. Le problème, c'est le temps : entre la rédaction du texte, la mise en page et l'impression, une affiche réussie peut engloutir une heure de préparation. L'IA ne tiendra jamais la paire de ciseaux ni le scotch à votre place, mais elle peut faire disparaître l'essentiel de ce temps de production : rédiger les textes, structurer les contenus, proposer des formulations adaptées au niveau de vos élèves. Vous relisez, vous ajustez, vous imprimez.
@@ -118,3 +119,4 @@ L'affichage de classe est un de ces chantiers que tout enseignant sait important
 - 📙 [Préparer ses cours avec l'IA : le guide complet](/article/preparer-ses-cours-ia-guide-complet/) — la méthode globale dont l'affichage n'est qu'un rouage.
 - 🎨 [Créer des visuels et des tableaux avec l'IA](/article/visuels-tableaux-ia/) — aller plus loin sur les supports graphiques et les tableaux de suivi.
 - 🤝 [Le règlement de classe et le climat scolaire avec l'IA](/article/reglement-classe-climat-ia/) — l'affiche des règles de vie, un cas d'usage d'affichage détaillé.
+- 🧠 [Cartes mentales : les faire construire par les élèves](/article/cartes-mentales-eleves-ia/) — de l'affiche que vous produisez à la carte que l'élève construit : le prolongement actif.
