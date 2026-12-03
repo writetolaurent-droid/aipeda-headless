@@ -120,3 +120,4 @@ L'affichage de classe est un de ces chantiers que tout enseignant sait important
 - 🎨 [Créer des visuels et des tableaux avec l'IA](/article/visuels-tableaux-ia/) — aller plus loin sur les supports graphiques et les tableaux de suivi.
 - 🤝 [Le règlement de classe et le climat scolaire avec l'IA](/article/reglement-classe-climat-ia/) — l'affiche des règles de vie, un cas d'usage d'affichage détaillé.
 - 🧠 [Cartes mentales : les faire construire par les élèves](/article/cartes-mentales-eleves-ia/) — de l'affiche que vous produisez à la carte que l'élève construit : le prolongement actif.
+- 💯 [Le 100e jour d’école : compteur, mur des 100 et collections](/article/cent-jours-ecole-activites-ia/) — l’affichage qui soutient un projet de classe sur l’année.

@@ -207,5 +207,6 @@ Une discipline suffit : zéro donnée personnelle dans le chat, relecture systé
 - 📮 [La correspondance scolaire avec l'IA](/article/correspondance-scolaire-ia/) — l'écrit relationnel côté élèves
 - 📙 [Préparer un conseil d'école avec l'IA : le guide du directeur](/article/conseil-ecole-directeur-ia/) — convocations et procès-verbaux mis en forme en quelques minutes.
 - 📁 [Monter un projet de classe avec l'IA](/article/projet-classe-monter-ia/) — la lettre de présentation du projet fait partie du dossier.
+- 💯 [Le 100e jour d’école : le mot aux familles et les 100 objets](/article/cent-jours-ecole-activites-ia/) — un cas concret de courrier à forte contrainte matérielle.
 
 *Copiez les prompts, adaptez-les à vos habitudes, gardez la plume : l'IA prépare le brouillon, c'est vous qui signez.*

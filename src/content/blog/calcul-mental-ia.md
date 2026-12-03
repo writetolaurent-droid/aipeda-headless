@@ -175,3 +175,4 @@ Le calcul mental demande peu de matériel et beaucoup de régularité : c’est 
 - 🍕 [Fractions et nombres décimaux avec l’IA](/article/fractions-decimaux-seances-ia/) — les écritures d’un même nombre, du partage à la droite graduée.
 - 📘 [Mettre en place ses rituels de classe avec l’IA](/article/rituels-classe-ia/) — où s’insère le calcul mental dans la journée.
 - 📙 [Rituels de français : conjugaison, grammaire et vocabulaire avec l’IA](/article/rituels-langue-francais-ia/) — l’autre famille de rituels quotidiens, côté langue.
+- 💯 [Le 100e jour d’école : collections, groupements et défis](/article/cent-jours-ecole-activites-ia/) — un point d’appui concret pour installer les automatismes du nombre.
