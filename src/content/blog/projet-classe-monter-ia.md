@@ -3,7 +3,7 @@ title: "Monter un projet de classe avec l’IA : de l’idée au dossier complet
 description: "Construire un projet de classe : objectifs, rétroplanning, lettres de partenariat et communication aux familles. L’IA rédige le dossier, vous décidez."
 category: "Préparer"
 pubDate: 2026-09-12
-updatedDate: 2026-09-16
+updatedDate: 2026-12-04
 ---
 
 Un projet de classe — un jardin pédagogique, un journal scolaire, un spectacle de théâtre, un escape game, un échange avec une école partenaire — donne du sens aux apprentissages comme peu de choses. Lire, écrire, calculer, débattre y trouvent une raison commune, visible, que les élèves expliquent d’eux-mêmes à la maison.
@@ -209,3 +209,4 @@ Un projet de classe réussi ne tient ni à un dossier spectaculaire ni à l’in
 - 🌱 [Projet EDD et développement durable avec l’IA](/article/projet-edd-developpement-durable-ia/) — un autre grand projet annuel, même méthode de pilotage.
 - 🎙️ [Exposé oral : préparer vos élèves avec l’IA](/article/expose-oral-preparation-ia/) — l’exposé comme produit final d’un projet de classe.
 - 🎭 [Atelier théâtre et expression dramatique avec l’IA](/article/theatre-expression-dramatique-ia/) — le spectacle comme produit final d’un projet de classe.
+🏕️ [Classe de découverte : monter le séjour avec nuitées avec l’IA](/article/classe-decouverte-sejour-nuitees-ia/) — le cas concret du projet le plus lourd de l’année : budget et rétroplanning.

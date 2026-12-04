@@ -3,7 +3,7 @@ title: "Sortie scolaire : préparer le dossier, la logistique et le plan B avec 
 description: "Dossier, autorisations, checklist, fiche sur site, plan B : préparez votre sortie scolaire avec l'IA. 4 prompts copier-coller pour l'enseignant."
 category: "Préparer"
 pubDate: 2026-08-31
-updatedDate: 2026-09-11
+updatedDate: 2026-12-04
 ---
 
 Une sortie scolaire réussie se joue des semaines avant le départ. Le projet pédagogique à rédiger, le site à réserver, le transport à organiser, les autorisations parentales à réunir, le matériel à lister, les familles à informer, l’encadrement à répartir — et, au fond, une question qui revient chaque année : « et s’il pleut le jour J ? ». Autant de pièces à assembler en amont, pendant que la classe continue de tourner.
@@ -197,3 +197,4 @@ La sortie scolaire reste ce qu’elle a toujours été : un moment fort pour la 
 - 📁 [Monter un projet de classe avec l’IA](/article/projet-classe-monter-ia/) — du dossier d’intention au rétroplanning.
 - 🎭 [Organiser un projet culturel avec l’IA](/article/projet-culturel-intervenant-exterieur-ia/) — accueillir un intervenant extérieur : dossier, planning, courriers.
 - 🏊 [Cycle natation : organiser la piscine avec l’IA](/article/cycle-natation-piscine-ia/) — autorisations, matériel et dispenses pour un cycle piscine complet.
+🏕️ [Classe de découverte : monter le séjour avec nuitées avec l’IA](/article/classe-decouverte-sejour-nuitees-ia/) — dossier, budget, rétroplanning et courriers pour un séjour de plusieurs jours.

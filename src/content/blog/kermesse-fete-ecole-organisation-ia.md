@@ -3,6 +3,7 @@ title: "Kermesse et fête d'école : comment l'IA peut porter l'organisation à 
 description: "Scénario, planning, affiches, courriers : l'IA en coulisses pour organiser une kermesse ou une fête d'école sans y passer vos soirées. Le prof reste pilote."
 category: "Préparer"
 pubDate: 2026-10-16
+updatedDate: 2026-12-04
 ---
 
 La kermesse de fin d'année (ou la fête de l'école, selon les traditions locales) a un talent particulier : elle arrive toujours en période de forte charge, juste quand les évaluations, les conseils de cycle et les dossiers de fin d'année s'accumulent. Et pourtant, derrière cette journée conviviale se cache un vrai projet : un scénario de spectacles, des ateliers à staffing, des affiches, des autorisations parentales, un planning de bénévoles, une communication aux familles dans parfois plusieurs langues. C'est exactement le genre de projet où l'IA générative fait gagner des heures — à condition de la garder en coulisses.
@@ -121,3 +122,4 @@ La kermesse ne doit plus coûter trois week-ends de mise en page. Conçu en équ
 - 🎭 [Atelier théâtre et expression dramatique avec l'IA](/article/theatre-expression-dramatique-ia/) — pour le volet spectacles de votre kermesse.
 - ✉️ [Courriers aux parents : l'IA comme assistant de rédaction](/article/courriers-parents-ia/) — la règle d'or « je fournis les faits, l'IA met en forme ».
 - 🏫 [Monter un projet de classe avec l'IA](/article/projet-classe-monter-ia/) — la dynamique de projet dont la kermesse peut être le point d'orgue.
+🏕️ [Classe de découverte : monter le séjour avec nuitées avec l'IA](/article/classe-decouverte-sejour-nuitees-ia/) — quand le financement passe par la coopérative et les actions de l'école.
