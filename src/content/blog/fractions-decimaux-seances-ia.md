@@ -3,6 +3,7 @@ title: "Fractions et nombres décimaux : préparer vos séances avec l’IA"
 description: "Fractions, équivalences, comparaisons, lien avec les décimaux : l’IA prépare vos supports, vos situations et votre différenciation. Vous gardez la main."
 category: "Préparer"
 pubDate: 2026-11-27
+updatedDate: 2026-12-08
 ---
 
 Peu de domaines résistent autant que celui-là. Une fraction n’est pas un nombre comme les autres : elle se lit comme un partage, se représente de dix façons, change de valeur quand on multiplie ses deux termes, et ne se compare pas comme un entier. Ajoutez les décimaux qui arrivent juste derrière — dixièmes, centièmes, droite graduée, lien avec les mesures — et vous avez le terrain où les malentendus s’installent durablement, souvent sans bruit, parce que l’élève récite correctement des règles qu’il n’a jamais comprises.
@@ -116,4 +117,5 @@ Fractions et décimaux ne demandent pas plus d’heures de classe : ils demanden
 - 📏 [Grandeurs et mesures au primaire : préparer vos séances avec l’IA](/article/grandeurs-mesures-seances-ia/) — le domaine qui porte naturellement les décimaux.
 - 🧩 [Situations-problèmes en maths et sciences avec l’IA](/article/situations-problemes-maths-ia/) — pour les problèmes de recherche au-delà des applications directes.
 - 🧮 [Calcul mental : fiches et séries graduées avec l’IA](/article/calcul-mental-ia/) — les automatismes numériques qui soutiennent les comparaisons.
+- ⚖️ [Proportionnalité au CM1-CM2 : préparer des séances qui font comprendre](/article/proportionnalite-cm1-cm2-ia/) — le chapitre qui prolonge les décimaux, avec les situations à trier et les contre-exemples.
 - 🎯 [Exercices différenciés : générer trois niveaux avec l’IA](/article/exercices-differencies-ia/) — la mécanique de graduation réutilisable dans tous les domaines.

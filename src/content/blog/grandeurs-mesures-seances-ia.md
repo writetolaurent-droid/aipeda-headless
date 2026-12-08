@@ -107,3 +107,4 @@ Les grandeurs et mesures n’ont pas besoin de plus de temps de préparation : e
 - 🧮 [Calcul mental : fiches et séries graduées avec l’IA](/article/calcul-mental-ia/) — les automatismes numériques qui soutiennent les conversions.
 - 🍕 [Fractions et nombres décimaux : préparer vos séances avec l’IA](/article/fractions-decimaux-seances-ia/) — le domaine où les supports de représentation changent tout.
 - 🧒 [Maths en maternelle avec l’IA : dénombrement, formes, logique](/article/maths-maternelle-seances-ia/) — en amont du cycle 2 : les ateliers de manipulation PS-MS-GS.
+- ⚖️ [Proportionnalité au CM1-CM2 : préparer des séances qui font comprendre avec l’IA](/article/proportionnalite-cm1-cm2-ia/) — échelles, prix au kilo et retours à l’unité : le lien direct avec les mesures.
