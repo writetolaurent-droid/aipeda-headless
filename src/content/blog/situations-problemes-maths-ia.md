@@ -203,6 +203,7 @@ Construire une situation-problème ne demande pas trois soirées de recherche do
 
 ## Aller plus loin
 
+- 🗓️ [La Semaine des mathématiques : en faire un levier, pas une vitrine](/article/semaine-mathematiques-ecole-ia/) — le format du problème du jour, tenu cinq jours, puis gardé en rituel.
 - 📘 [Préparer ses cours avec l’IA : guide complet](/article/preparer-ses-cours-ia-guide-complet/) — La page pilier pour intégrer l’IA dans toute votre préparation
 - 📘 [Calcul mental : fiches et séries graduées avec l’IA](/article/calcul-mental-ia/) — l’automatisation du calcul, complément du « chercher ».
 - 📐 [Préparer ses séances de géométrie avec l’IA](/article/seances-geometrie-ia/) — programmes de construction gradués et ateliers manipulés, la discipline voisine du tracé.

@@ -174,6 +174,7 @@ Le jeu papier est le format d’entraînement le plus accepté de la classe — 
 
 ## Aller plus loin
 
+- 🗓️ [La Semaine des mathématiques : en faire un levier, pas une vitrine](/article/semaine-mathematiques-ecole-ia/) — organiser quatre ateliers qui tournent sur une semaine, sans écran.
 - 🗝️ [Créer un escape game pédagogique avec l’IA](/article/escape-game-classe-ia/) — Le format immersion complète : scénario, énigmes liées aux programmes, débriefing
 - 🧩 [Créer des exercices différenciés avec l’IA : 3 niveaux en 5 minutes](/article/exercices-differencies-ia/) — La logique des niveaux appliquée aux exercices classiques
 - 🔁 [Mettre en place ses rituels de classe avec l’IA](/article/rituels-classe-ia/) — Intégrer les jeux dans les rituels quotidiens de la classe

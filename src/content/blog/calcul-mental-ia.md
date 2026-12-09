@@ -168,6 +168,7 @@ Le calcul mental demande peu de matériel et beaucoup de régularité : c’est 
 
 ## Aller plus loin
 
+- 🗓️ [La Semaine des mathématiques : en faire un levier, pas une vitrine](/article/semaine-mathematiques-ecole-ia/) — cinq jours de recherche quotidienne, où le calcul mental devient un outil et non une fin.
 - 📗 [Préparer ses cours avec l’IA : le guide complet](/article/preparer-ses-cours-ia-guide-complet/) — la méthode globale de préparation.
 - 📙 [Situations-problèmes en maths : les construire avec l’IA](/article/situations-problemes-maths-ia/) — le complément « chercher », distinct de l’automatisation.
 - 📒 [Jeux pédagogiques papier avec l’IA](/article/jeux-pedagogiques-papier-ia/) — transformer l’entraînement en jeu de plateau.

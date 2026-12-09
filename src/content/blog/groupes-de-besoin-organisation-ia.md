@@ -194,6 +194,7 @@ Organiser des groupes de besoin, c’est avant tout un travail d’organisation 
 
 ## Aller plus loin
 
+- 🗓️ [La Semaine des mathématiques : en faire un levier, pas une vitrine](/article/semaine-mathematiques-ecole-ia/) — différencier par l’aide plutôt que par le groupe : le même problème pour tous.
 - 📘 [Préparer ses cours avec l’IA : guide complet](/article/preparer-ses-cours-ia-guide-complet/) — La page pilier pour intégrer l’IA dans toute votre préparation
 - 🎯 [Créer des exercices différenciés avec l’IA](/article/exercices-differencies-ia/) — Le contenu des variantes, une fois les groupes posés
 - 📊 [Évaluation diagnostique avec l’IA](/article/evaluation-diagnostique-ia/) — Photographier les besoins de départ pour constituer les groupes

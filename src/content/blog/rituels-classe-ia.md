@@ -188,6 +188,7 @@ Et le cœur du dispositif ne bouge pas : vous animez, questionnez, corrigez, obs
 
 ## Aller plus loin
 
+- 🗓️ [La Semaine des mathématiques : en faire un levier, pas une vitrine](/article/semaine-mathematiques-ecole-ia/) — comment convertir une semaine événementielle en rituel hebdomadaire de 20 minutes.
 - 📘 [Préparer ses cours avec l'IA : le guide complet](/article/preparer-ses-cours-ia-guide-complet/) — Le guide pilier du cocon, avec 5 étapes et des dizaines de prompts
 - 📗 [Calcul mental : fiches et séries graduées avec l'IA](/article/calcul-mental-ia/) — un rituel d'oral de cinq minutes, clé en main.
 - 🖼️ [Générer des visuels pour le tableau en un clic avec l'IA](/article/visuels-tableaux-ia/) — Créer les affichages et routines visuelles de la classe
