@@ -215,6 +215,7 @@ La grille finale, elle, reste une décision professionnelle collective. L’équ
 
 - 📘 [Préparer ses cours avec l’IA : guide complet](/article/preparer-ses-cours-ia-guide-complet/) — La page pilier pour intégrer l’IA dans toute votre préparation
 - 🗓️ [Créer sa progression annuelle avec l’IA](/article/progression-annuelle-ia/) — Poser le cadre annuel que votre grille doit servir
+- 📔 [Le cahier journal avec l’IA](/article/cahier-journal-ia/) — Transformer la grille horaire en cahier journal semaine après semaine
 - 🤝 [Co-intervention et décloisonnement avec l’IA](/article/co-intervention-decloisonnement-ia/) — organiser l’échange de services sans exploser la charge documentaire.
 - 🔁 [Mettre en place des rituels de classe avec l’IA](/article/rituels-classe-ia/) — Stabiliser les moments récurrents de votre journée
 - 📋 [Préparer sa rentrée avec l’IA : checklist complète](/article/preparer-rentree-ia/) — Affichages, planning, courriers : tout cadrer avant le jour J

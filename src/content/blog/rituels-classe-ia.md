@@ -202,5 +202,6 @@ Et le cœur du dispositif ne bouge pas : vous animez, questionnez, corrigez, obs
 - ⏱️ [Les transitions et moments courts avec l'IA](/article/transitions-moments-courts-ia/) — occuper les micro-moments sans éparpillement
 - 🔄 [Reprise après les vacances : réactiver les acquis avec l'IA](/article/reprise-apres-vacances-reactivation-ia/) — redémarrer la classe et réactiver les acquis après une coupure.
 - 🔢 [Le 100e jour d’école : un projet qui compte vraiment](/article/cent-jours-ecole-activites-ia/) — l’aboutissement du compteur quotidien, et comment le préparer sans y passer trois soirées.
+- 📔 [Le cahier journal avec l’IA](/article/cahier-journal-ia/) — inscrire les rituels dans la trame de la semaine, puis n’écrire que les bilans.
 
 *Trois prompts ce week-end, une semaine de rituels prête lundi matin. Copiez, relisez, ajustez.*

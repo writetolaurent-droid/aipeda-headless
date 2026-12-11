@@ -240,5 +240,6 @@ Et une fois la progression posée, place à la séquence. Pour aller plus loin s
 - 📚 [Histoire-géo : repères et documents avec l'IA](/article/histoire-geo-reperes-ia/) — Construire les séquences des périodes du programme
 - 🔗 [Créer des ponts interdisciplinaires : le défi n°3](/article/defi-interdisciplinarite/) — Transformer une séquence en projet interdisciplinaire cadré
 - 🤝 [Travail en équipe de cycle avec l'IA](/article/travail-equipe-cycle-ia/) — harmoniser et mutualiser entre niveaux.
+- 📔 [Le cahier journal avec l'IA](/article/cahier-journal-ia/) — la déclinaison quotidienne de la progression, sans y passer le dimanche soir.
 
 *L'IA génère la trame. Vous gardez le cap.*

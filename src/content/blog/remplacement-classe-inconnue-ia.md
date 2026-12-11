@@ -188,5 +188,6 @@ Le remplacement surprise ne se prépare pas comme un cours : il se prépare comm
 - 🔁 [Générer un plan B pédagogique avec l’IA](/article/imprevu-pedagogique-plan-b-ia/) — La logique des activités de secours appliquée à votre classe titulaire
 - ⏱️ [Mon workflow 30 min pour préparer une séquence avec l’IA](/article/workflow-30min-sequence/) — Le workflow standard quand vous avez le temps de préparer une vraie séquence
 - 🎯 [Créer des quiz interactifs avec l’IA](/article/quiz-interactif-ia/) — Des activités « pont » pour relancer une classe à tout moment
+- 📔 [Le cahier journal avec l'IA](/article/cahier-journal-ia/) — La fiche de continuité que le remplaçant lit vraiment, en une page
 
 *Une trame, une banque, deux messages : vingt minutes la veille, et la classe inconnue devient une classe comme les autres.*

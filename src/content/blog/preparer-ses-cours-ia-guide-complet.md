@@ -310,5 +310,6 @@ Ce guide est la **page pilier** du cocon KAIEDU sur la préparation de cours ave
 - 📋 [Créer des grilles d'évaluation avec l'IA](/article/grilles-evaluation-ia/) — Des critères clairs en quelques minutes
 - 📝 [Automatiser la correction de vos copies avec l'IA](/article/automatiser-correction-ia/) — Le pré-travail de correction pour gagner du temps
 - 💬 [Donner un feedback personnalisé et rapide](/article/feedback-rapide-ia/) — Des formulations constructives en secondes
+- 📔 [Le cahier journal avec l'IA](/article/cahier-journal-ia/) — Cinq prompts pour la trame, les journées détaillées et les bilans du soir
 
 
