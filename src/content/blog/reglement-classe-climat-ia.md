@@ -173,6 +173,7 @@ Un règlement de classe est le premier geste de climat de l’année, et sa fabr
 - 🗳️ [Conseil d’élèves avec l’IA](/article/conseil-eleves-cooperation-ia/) — la parole des élèves, cadrée et outillée.
 - ⏱️ [Les transitions et moments courts avec l’IA](/article/transitions-moments-courts-ia/) — des passages ritualisés qui préservent le climat
 - 🧱 [Affichage de classe et affiches avec l’IA](/article/affichage-classe-affiches-ia/) — l’affiche des règles de vie, rédigée et différenciée en quelques minutes
+- 🧠 [Compétences psychosociales : préparer des séances avec l’IA](/article/competences-psychosociales-ia/) — les gestes qui font tenir un cadre au quotidien.
 - 🤝 [Médiation entre élèves avec l’IA](/article/mediation-conflits-eleves-ia/) — des outils préparés, un entretien humain
 - 🏛️ [EMC : construire vos séances d’enseignement moral et civique avec l’IA](/article/emc-seances-ia/) — des dilemmes qui mettent les règles à l’épreuve.
 - 🗳️ [Élection des délégués de classe avec l’IA](/article/delegues-classe-election-ia/) — outiller le mandat des élèves élus, pas seulement le jour du vote.

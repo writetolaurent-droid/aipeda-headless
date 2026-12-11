@@ -1,6 +1,6 @@
 ---
 title: "Analyser les résultats d’une évaluation avec l’IA (sans données sensibles)"
-description: "Collez vos taux de réussite par item, anonymisés : 4 prompts copier-coller pour identifier les priorités de remédiation et structurer la suite de votre séquence."
+description: "Collez vos taux de réussite par item, anonymisés : 4 prompts copier-coller pour identifier les priorités de remédiation et la suite à donner."
 category: "Évaluer"
 pubDate: 2026-09-02
 updatedDate: 2026-09-13

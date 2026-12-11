@@ -1,6 +1,6 @@
 ---
 title: "Élèves allophones : adapter vos consignes et supports avec l'IA"
-description: "Lexique simplifié, consignes accessibles, imagiers et étayage : l'IA aide le professeur à produire des supports linguistiquement accessibles aux élèves allophones."
+description: "Lexique simplifié, consignes accessibles, imagiers et étayage : l'IA aide à produire des supports accessibles aux élèves allophones."
 category: "Différencier"
 pubDate: 2026-08-29
 ---

@@ -180,4 +180,5 @@ Préparez vos outils quand tout va bien. Ils seront prêts le jour où la cour d
 - 🤝 [Conseil d’élèves et coopération avec l’IA](/article/conseil-eleves-cooperation-ia/) — un lieu institutionnel pour parler des tensions
 - 🎓 [Atelier philo et débat : l’IA en coulisses](/article/atelier-philo-debat-ia/) — apprendre le désaccord constructif
 - 🧩 [Tutorat entre pairs avec l’IA](/article/tutorat-entre-pairs-ia/) — renforcer les liens positifs entre élèves
+- 🧠 [Compétences psychosociales : préparer des séances avec l’IA](/article/competences-psychosociales-ia/) — le travail de fond qui rend la médiation possible.
 - 🧒 [Accueillir un nouvel élève en cours d’année](/article/accueil-nouvel-eleve-annee-ia/) — intégrer un élève arrivant : binôme cadré et brise-glace préparés avec l’IA

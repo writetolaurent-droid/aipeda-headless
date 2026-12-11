@@ -1,6 +1,6 @@
 ---
 title: "La Semaine des mathématiques : en faire un levier, pas une vitrine"
-description: "Cinq problèmes, cinq jours, quatre ateliers qui tournent : préparer la Semaine des mathématiques avec l’IA sans y passer trois week-ends — et sans que la semaine s’arrête au vendredi soir."
+description: "Cinq problèmes, cinq jours, quatre ateliers : préparer la Semaine des mathématiques avec l’IA sans y passer trois week-ends."
 category: "Préparer"
 pubDate: 2026-12-09
 ---
