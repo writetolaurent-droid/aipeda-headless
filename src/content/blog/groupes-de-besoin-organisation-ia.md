@@ -207,3 +207,4 @@ Organiser des groupes de besoin, c’est avant tout un travail d’organisation 
 - 🧠 [Élèves HPI : nourrir sans surcharger avec l’IA](/article/eleves-hpi-haut-potentiel-ia/) — différencier aussi pour le haut du spectre.
 - 🏫 [Organiser ses APC avec l’IA](/article/apc-activites-pedagogiques-complementaires-ia/) — le dispositif des 2 h hebdomadaires, ciblé et tracé.
 - 💯 [Le 100e jour d’école : ateliers tournants et collections de 100](/article/cent-jours-ecole-activites-ia/) — une matinée entière organisée en rotation.
+- 📄 [Rédiger un PPRE avec l'IA](/article/ppre-rediger-ia/) — traduire les objectifs du PPRE en actions dans les créneaux existants.

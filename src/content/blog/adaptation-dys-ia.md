@@ -232,3 +232,4 @@ Adapter ses supports pour les élèves DYS n'est plus un luxe réservé aux soir
 - 📗 [Textes décodables pour le CP avec l'IA](/article/decodage-lecture-cp-ia/) — des textes calés sur votre progression, graphie par graphie
 - 🤝 [Travailler avec son AESH : supports adaptés](/article/aesh-supports-adaptes-ia/) — l'adaptation en équipe, données personnelles jamais transmises.
 - 🧠 [Cartes mentales construites par les élèves](/article/cartes-mentales-eleves-ia/) — trames pré-tracées, étiquettes à coller : l'échafaudage qui laisse la décision à l'élève.
+- 📄 [Rédiger un PPRE avec l'IA](/article/ppre-rediger-ia/) — objectifs mesurables et bilan : ce qui distingue un PPRE d'un PAP.

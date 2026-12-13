@@ -210,3 +210,4 @@ Rédiger les appréciations ne deviendra jamais la partie la plus réjouissante 
 - ✉️ [Courriers aux parents avec l’IA](/article/courriers-parents-ia/) — L’autre écrit exigeant de la relation familles
 - 📙 [Liaison CM2-6e : le dossier de passage avec l’IA](/article/liaison-cm2-sixieme-ia/) — L’autre écrit exigeant : la synthèse des acquis vers le collège
 - 🏆 [Carnet de réussites avec l’IA](/article/portfolio-reussites-ia/) — valoriser les progrès au-delà du livret
+- 📄 [Rédiger un PPRE avec l'IA](/article/ppre-rediger-ia/) — le bilan de fin de PPRE, écrit avec des faits et non des impressions.
