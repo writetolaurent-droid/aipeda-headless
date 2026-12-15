@@ -169,5 +169,6 @@ Une séance d’EMC réussie ne se juge pas à la qualité de sa fiche, mais à 
 - 🧠 [Compétences psychosociales à l’école : préparer des séances avec l’IA](/article/competences-psychosociales-ia/) — entraîner des gestes précis, sans leçon de morale.
 - 🗳️ [Élection des délégués de classe avec l’IA](/article/delegues-classe-election-ia/) — le dossier complet d’un scrutin vécu en classe.
 - 🚧 [Règlement de classe et climat scolaire avec l’IA](/article/reglement-classe-climat-ia/) — les règles que les dilemmes mettent à l’épreuve.
+- 🚸 [Harcèlement scolaire : prévenir, objectiver, réagir avec l’IA](/article/harcelement-scolaire-prevention-ia/) — séance de prévention, chronologie des faits, entretien et courrier à la famille : quatre prompts à copier.
 - 🗳️ [Conseil d’élèves avec l’IA](/article/conseil-eleves-cooperation-ia/) — l’instance où la parole des élèves devient décision.
 - 🌱 [Projet EDD et développement durable avec l’IA](/article/projet-edd-developpement-durable-ia/) — l’engagement écologique de la classe, cousin de l’EMC.

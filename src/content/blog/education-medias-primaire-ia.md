@@ -3,6 +3,7 @@ title: "Éducation aux médias au primaire : préparer le tri de l’information
 description: "Préparer des séances d’éducation aux médias au primaire : tri de l’info, vérification de sources. L’IA prépare les documents, l’élève analyse sur papier."
 category: "Préparer"
 pubDate: 2026-09-14
+updatedDate: 2026-12-15
 ---
 
 L’éducation aux médias et à l’information figure dans les programmes, et tout le monde y souscrit : les élèves apprendront à trier l’info toute leur vie. Mais quand vient le moment de préparer une séance concrète, la réalité rattrape l’ambition. Il faut dénicher des exemples d’informations fiables et d’autres douteuses, les adapter au niveau de lecture de la classe, construire une grille d’analyse, tout vérifier, tout imprimer. Une soirée entière pour quarante-cinq minutes de classe.
@@ -202,5 +203,6 @@ La règle tient en une ligne : l’IA prépare, le prof vérifie, l’élève pe
 
 - 📙 [Le guide complet pour préparer ses cours avec l’IA](/article/preparer-ses-cours-ia-guide-complet/) — la méthode KAIEDU de A à Z
 - 🎓 [Atelier philo et débat : l’IA en coulisses](/article/atelier-philo-debat-ia/) — esprit critique et prise de parole
+- 🚸 [Harcèlement scolaire : prévenir, objectiver, réagir avec l’IA](/article/harcelement-scolaire-prevention-ia/) — cyberharcèlement : les mots pour en parler en classe et la suite à donner.
 - 🗺️ [Histoire-géo : repères et frises avec l’IA](/article/histoire-geo-reperes-ia/) — situer l’information dans le temps
 - ❓ [Questionnaires de lecture avec l’IA](/article/questionnaire-lecture-ia/) — entraîner la compréhension de documents

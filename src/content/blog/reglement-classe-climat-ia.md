@@ -170,6 +170,7 @@ Un règlement de classe est le premier geste de climat de l’année, et sa fabr
 - 🎒 [Préparer sa rentrée avec l’IA](/article/preparer-rentree-ia/) — tout le dossier de début d’année, règlement compris.
 - 💬 [Animer un atelier philo et débat avec l’IA](/article/atelier-philo-debat-ia/) — le cadre des discussions collectives.
 - ✉️ [Des courriers aux parents avec l’IA](/article/courriers-parents-ia/) — la communication famille, prête à adapter.
+- 🚸 [Harcèlement scolaire : prévenir, objectiver, réagir avec l’IA](/article/harcelement-scolaire-prevention-ia/) — quand le règlement ne suffit plus : chronologie des faits, entretien, courrier à la famille.
 - 🗳️ [Conseil d’élèves avec l’IA](/article/conseil-eleves-cooperation-ia/) — la parole des élèves, cadrée et outillée.
 - ⏱️ [Les transitions et moments courts avec l’IA](/article/transitions-moments-courts-ia/) — des passages ritualisés qui préservent le climat
 - 🧱 [Affichage de classe et affiches avec l’IA](/article/affichage-classe-affiches-ia/) — l’affiche des règles de vie, rédigée et différenciée en quelques minutes

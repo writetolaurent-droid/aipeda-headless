@@ -3,6 +3,7 @@ title: "Compétences psychosociales à l’école : préparer des séances qui t
 description: "Compétences psychosociales au primaire : programmer des séances courtes et régulières, les faire vivre sans moraliser, et préparer le tout avec l’IA."
 category: "Préparer"
 pubDate: 2026-12-11
+updatedDate: 2026-12-15
 ---
 
 Le développement des compétences psychosociales est devenu un objectif explicite de l’institution, et presque tous les enseignants sont d’accord avec l’idée. Le problème commence à la deuxième ligne : dans quel créneau ? Avec quel support ? Et surtout, comment savoir si l’on a fait autre chose qu’une séance de discussion sympathique dont personne ne se souvient en janvier ?
@@ -141,6 +142,7 @@ Les compétences psychosociales s’installent par petites doses régulières, s
 ## Aller plus loin
 
 - 🧭 [EMC : préparer ses séances avec l’IA](/article/emc-seances-ia/) — le voisin direct, avec la distinction entre jugement moral et entraînement des gestes.
+- 🚸 [Harcèlement scolaire : prévenir, objectiver, réagir avec l’IA](/article/harcelement-scolaire-prevention-ia/) — quatre prompts pour la prévention, la chronologie des faits et la parole à la famille.
 - 🤝 [Médiation entre élèves : organiser un dispositif avec l’IA](/article/mediation-conflits-eleves-ia/) — quand le conflit est déjà là et qu’il faut un cadre, pas une séance.
 - 🏫 [Règlement de classe et climat de classe : construire avec l’IA](/article/reglement-classe-climat-ia/) — le cadre collectif sur lequel les séances s’appuient.
 - 🗣️ [Conseil d’élèves et coopération : préparer avec l’IA](/article/conseil-eleves-cooperation-ia/) — le moment de la semaine où les gestes sociaux se réinvestissent le plus naturellement.
