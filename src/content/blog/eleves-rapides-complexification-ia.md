@@ -193,6 +193,7 @@ Différencier vers le haut, ce n'est pas occuper les élèves rapides : c'est le
 - 🤝 [Tutorat entre pairs avec l'IA](/article/tutorat-entre-pairs-ia/) — Faites de vos élèves rapides des tuteurs outillés
 - 📚 [Défi lecture avec l'IA](/article/lecture-personnelle-ia/) — une lecture personnelle outillée pour les lecteurs avides qui finissent tôt.
 - 🗂️ [Plan de travail et ateliers autonomes avec l'IA](/article/plan-travail-ateliers-autonomes-ia/) — des tâches variées prêtes dans le plan de la semaine.
+- 🧭 [Enseignement explicite : modeler, guider, vérifier](/article/enseignement-explicite-ia/) — ce qui vient avant la complexification : la pratique guidée.
 - 🧠 [Élèves HPI : nourrir sans surcharger avec l'IA](/article/eleves-hpi-haut-potentiel-ia/) — le profil haut potentiel, au-delà de la simple rapidité.
 - 📘 [Préparer ses cours avec l'IA : le guide complet](/article/preparer-ses-cours-ia-guide-complet/) — Le guide pilier du cocon : workflow complet et dizaines de prompts
 
