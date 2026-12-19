@@ -233,6 +233,7 @@ Et une fois la progression posée, place à la séquence. Pour aller plus loin s
 - 📐 [Améliorer une séquence pédagogique avec l'IA](/article/ameliorer-sequence-pedagogique/) — Enrichir une séquence existante
 - 📋 [Préparer sa rentrée avec l'IA : la checklist complète](/article/preparer-rentree-ia/) — Démarrer l'année avec une organisation déjà cadrée
 - 🗓️ [Construire l'emploi du temps de votre classe avec l'IA](/article/emploi-du-temps-classe-ia/) — Traduire votre progression en grille horaire équilibrée
+- 🔄 [Reprise après les vacances : réactivez les acquis avec l’IA](/article/reprise-apres-vacances-reactivation-ia/) — ce qui se rejoue à chaque retour de congé, période 2 comprise
 
 **Outils et prompts**
 - 🎯 [Quelle IA pour les professeurs des écoles ?](/article/quelle-ia-professeurs-ecoles/) — Le comparatif 2026 pour choisir son outil

@@ -112,7 +112,7 @@ Comptez une soirée : une passe de génération avec les quatre prompts, puis un
 
 ### Et si l’élève est allophone ?
 
-Le dossier d’accueil s’applique aussi, avec deux couches en plus : supports visuels et adaptation des consignes, côté classe ; traduction du courrier et premier contact adapté, côté famille. Nos articles sur les [élèves allophones](/article/eleves-allophones-ia/) détaillent ces deux volets.
+Le dossier d’accueil s’applique aussi, avec deux couches en plus : supports visuels et adaptation des consignes, côté classe ; traduction du courrier et premier contact adapté, côté famille. Nos articles sur les [élèves allophones](/article/eleves-allophones-ia/) détaillent ces deux volets, et [évaluer un élève allophone sans le pénaliser](/article/evaluer-eleve-allophone-ia/) fournit la grille à deux entrées pour le jour de l’évaluation.
 
 ## Conclusion
 

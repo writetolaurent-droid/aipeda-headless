@@ -32,7 +32,7 @@ La méthode tient en quatre prompts : lister les contraintes fixes, générer la
 
 ## Pourquoi la grille horaire dévore autant de temps
 
-Une grille d’emploi du temps, ce n’est pas un tableau à remplir : c’est un casse-tête de contraintes. Le gymnase n’ouvre que tel matin, et il est partagé. L’intervenant ne vient qu’un jour précis. La natation mobilise un créneau complet, l’anglais un autre, le décloisonnement regroupe deux classes sur un temps commun. À chaque contrainte fixée, l’espace disponible se resserre.
+Une grille d’emploi du temps, ce n’est pas un tableau à remplir : c’est un casse-tête de contraintes. Le gymnase n’ouvre que tel matin, et il est partagé. L’intervenant ne vient qu’un jour précis. La natation mobilise un créneau complet, [l’anglais](/article/anglais-primaire-sequence-ia/) un autre, le décloisonnement regroupe deux classes sur un temps commun. À chaque contrainte fixée, l’espace disponible se resserre.
 
 Le problème n’est pas intellectuellement difficile — c’est un problème de permutations. Mais c’est précisément ce qui le rend épuisant : des dizaines de micro-décisions dépendantes, à renouveler à chaque nouveauté. On déplace un bloc, deux autres se chevauchent, on recommence.
 

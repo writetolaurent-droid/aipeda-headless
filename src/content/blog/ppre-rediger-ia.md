@@ -221,4 +221,5 @@ Commencez par le prompt 1, avec vos observations brutes, sans nom et sans dossie
 - 🌍 [Élèves allophones : adapter vos consignes et supports](/article/eleves-allophones-ia/) — le cas fréquent d'une difficulté liée à la langue plutôt qu'aux apprentissages.
 - 📝 [Appréciations du livret scolaire : les rédiger avec l'IA](/article/appreciations-livret-scolaire-ia/) — le vocabulaire factuel, sans jugement, qui sert aussi au PPRE.
 - 📔 [Remplacement à la dernière minute : préparer une journée](/article/remplacement-classe-inconnue-ia/) — transmettre les PPRE en cours fait partie de la continuité.
+- 🤝 [Travailler avec son AESH : préparer des supports adaptés avec l’IA](/article/aesh-supports-adaptes-ia/) — quand l’accompagnement relève de l’AESH et des aménagements plutôt que du PPRE.
 - 📘 [Préparer ses cours avec l'IA : le guide complet](/article/preparer-ses-cours-ia-guide-complet/) — la méthode d'ensemble, de la programmation à la différenciation.

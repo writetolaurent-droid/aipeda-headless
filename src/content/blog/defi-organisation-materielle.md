@@ -186,3 +186,4 @@ Vous restez aux commandes : l'adéquation à votre salle, l'ajustement à vos é
 - 🎯 [Défi n°2 : gérer l'hétérogénéité de la classe avec l'IA](/article/defi-heterogeneite/) — Produire des variantes d'ateliers adaptées à chaque profil
 - 🌉 [Défi n°3 : créer des ponts interdisciplinaires avec l'IA](/article/defi-interdisciplinarite/) — Connecter les disciplines pour donner du sens aux apprentissages
 - 📝 [Créer ses supports de cours avec l'IA : la méthode zéro page blanche](/article/creer-supports-cours-ia/) — Générer les documents du quotidien avec 4 prompts concrets
+- 🪑 [Organiser une classe flexible avec l’IA](/article/classe-flexible-amenagement-espace-ia/) — plans d’aménagement, charte de déplacement et ateliers adaptés à l’espace

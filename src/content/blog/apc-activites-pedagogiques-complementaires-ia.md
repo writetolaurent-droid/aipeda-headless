@@ -27,7 +27,7 @@ C’est exactement ce que l’IA peut prendre en charge, au cartable : croiser d
 
 ## Choisir les élèves : l’IA croise, vous décidez
 
-Le moment qui coûte le plus cher dans les APC n’est pas la séance : c’est la constitution des groupes. Vous avez déjà les données — résultats des évaluations nationales, dictées, captations de lecture, évaluations de mathématiques. Elles dorment dans des cahiers, des tableurs, des copies. Les croiser à la main pour dégager des besoins communs prend une soirée ; demander à l’IA de le faire prend dix minutes.
+Le moment qui coûte le plus cher dans les APC n’est pas la séance : c’est la constitution des groupes. Vous avez déjà les données — résultats des [évaluations repères CP et CE1](/article/evaluations-reperes-cp-ce1-ia/), dictées, captations de lecture, évaluations de mathématiques. Elles dorment dans des cahiers, des tableurs, des copies. Les croiser à la main pour dégager des besoins communs prend une soirée ; demander à l’IA de le faire prend dix minutes.
 
 La méthode est simple et respecte la confidentialité : vous recopiez les résultats sans aucun nom. Les prénoms deviennent Élève A, Élève B, Élève C, et vous gardez la clé de correspondance pour vous seule. L’IA reçoit des scores anonymes ; elle renvoie un tableau de repérage — les besoins qui reviennent, les élèves qui partagent la même difficulté, les regroupements possibles.
 

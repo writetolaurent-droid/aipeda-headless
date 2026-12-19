@@ -169,6 +169,7 @@ La réunion de rentrée n’est pas un examen : c’est la première rencontre d
 - 📗 [Préparer ses cours avec l’IA : le guide complet](/article/preparer-ses-cours-ia-guide-complet/) — la méthode globale de préparation.
 - 📙 [Préparer sa rentrée avec l’IA : la checklist complète](/article/preparer-rentree-ia/) — tout le reste de la rentrée, avant la réunion.
 - 📒 [Courriers aux parents avec l’IA](/article/courriers-parents-ia/) — les communications écrites qui accompagnent la réunion.
+- 🏠 [Devoirs à la maison : les concevoir différenciés avec l’IA](/article/devoir-maison-differencie-ia/) — la question revient à chaque réunion : arriver avec une réponse prête.
 - 📘 [Communiquer avec les familles allophones](/article/communication-familles-allophones-ia/) — rendre le mémo et les supports accessibles à toutes les familles.
 - 🏆 [Carnet de réussites avec l’IA](/article/portfolio-reussites-ia/) — un support concret à feuilleter avec les familles
 - 📙 [Préparer un conseil d’école avec l’IA : le guide du directeur](/article/conseil-ecole-directeur-ia/) — ordre du jour, rapport et présentation sans y passer ses soirées.

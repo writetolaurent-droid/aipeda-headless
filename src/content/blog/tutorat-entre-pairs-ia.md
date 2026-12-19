@@ -180,5 +180,6 @@ Le tutorat entre pairs ne coûte presque rien et rapporte beaucoup — quand il 
 - 🧩 [Exercices différenciés avec l’IA](/article/exercices-differencies-ia/) — Un même objectif, trois niveaux
 - ✍️ [Fiches de calcul mental graduées](/article/calcul-mental-ia/) — Le support idéal pour vos binômes
 - 🤝 [Médiation entre élèves avec l’IA](/article/mediation-conflits-eleves-ia/) — des outils de réparation prêts à l’emploi
+- 🎓 [Accueillir un stagiaire en classe : organiser le tutorat avec l’IA](/article/stagiaire-tutorat-accueil-ia/) — le même cadrage du rôle, côté adulte en formation
 
 *Copiez, ajustez, imprimez — et laissez vos élèves s’expliquer l’essentiel.*

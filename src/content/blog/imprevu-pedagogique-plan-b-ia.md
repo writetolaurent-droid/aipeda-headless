@@ -196,3 +196,4 @@ L'IA ne pilote rien : elle fabrique, en coulisses, une proposition que vous vali
 - 🎯 [Créer des quiz interactifs avec l'IA](/article/quiz-interactif-ia/) — Des activités de révision qui font d'excellentes activités « pont »
 - 🚌 [Préparer une sortie scolaire avec l'IA](/article/sortie-scolaire-ia/) — Checklists, dossier et plan B : la préparation amont du cas le plus structuré
 - 🧳 [Remplacement sur classe inconnue : la journée prête en 20 minutes](/article/remplacement-classe-inconnue-ia/) — Le cas extrême de l'imprévu : une classe entière que vous ne connaissez pas
+- 🎭 [Projet culturel : organiser une intervention extérieure avec l’IA](/article/projet-culturel-intervenant-exterieur-ia/) — quand l’intervenant vient pour de bon : convention, calendrier, matières et budget
