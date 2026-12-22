@@ -3,6 +3,7 @@ title: "Enseignement explicite : modeler, guider, vérifier — avec l’IA"
 description: "Quatre prompts pour passer d’une séance expliquée à une séance explicite : script de modelage, exemples et contre-exemples, pratique guidée, vérification."
 category: "Préparer"
 pubDate: 2026-12-18
+updatedDate: 2026-12-22
 ---
 
 Expliquer une fois, puis distribuer l’exercice. C’est le scénario le plus courant d’une séance de primaire — et le plus coûteux : quelques élèves ont suivi, les autres recopient, et l’on découvre l’écart à la correction. On incrimine alors l’attention, la mémoire, la concentration, alors que le plus souvent la marche a été sautée : personne n’a montré devant eux comment on pense avant de faire.
@@ -185,3 +186,4 @@ Comptez vingt minutes pour un script de modelage, une dizaine pour une banque d�
 - 🧩 [Exercices différenciés : les construire avec l’IA](/article/exercices-differencies-ia/) — même objectif, plusieurs niveaux de guidage.
 - 🚀 [Élèves rapides : complexifier au lieu d’occuper](/article/eleves-rapides-complexification-ia/) — ce qui vient après la pratique autonome.
 - ⏱️ [Le workflow 30 minutes](/article/workflow-30min-sequence/) — préparer une séance complète avant le café.
+- 🟣 [Apprendre à apprendre au primaire avec l’IA](/article/apprendre-a-apprendre-primaire-ia/) — le même modelage, appliqué au geste d’apprendre.

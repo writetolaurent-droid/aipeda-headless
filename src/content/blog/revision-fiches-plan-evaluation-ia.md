@@ -105,4 +105,5 @@ Préparer une évaluation, ce n’est pas seulement concevoir l’épreuve : c�
 - 📊 [Analyser les résultats d’une évaluation avec l’IA](/article/resultats-evaluations-analyse-ia/) — une fois l’évaluation passée, donner du sens aux résultats.
 - 🔍 [L’évaluation diagnostique avec l’IA](/article/evaluation-diagnostique-ia/) — le repérage en début de séquence, le complément logique du diagnostic à mi-parcours.
 - 🎲 [Séance-jeu de révision avec l’IA](/article/escape-game-classe-ia/) — une autre façon de réviser : la classe transformée en énigmes.
+- 🧠 [Apprendre à apprendre : les méthodes de travail au primaire](/article/apprendre-a-apprendre-primaire-ia/) — les gestes d’entraînement à installer avant toute évaluation.
 - 🧠 [Cartes mentales construites par les élèves](/article/cartes-mentales-eleves-ia/) — choisir, relier, justifier : réviser en reconstruisant la leçon plutôt qu’en la relisant.

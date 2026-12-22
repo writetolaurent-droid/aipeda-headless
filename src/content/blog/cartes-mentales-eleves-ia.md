@@ -3,6 +3,7 @@ title: "Cartes mentales : les faire construire par les élèves avec l’IA"
 description: "L’IA prépare trames, critères et relances ; les élèves dessinent et relient. Méthode, 4 prompts et limites pour des cartes mentales qui apprennent vraiment."
 category: "Préparer"
 pubDate: 2026-12-01
+updatedDate: 2026-12-22
 ---
 
 La leçon est sue. Vendredi, elle est oubliée. Entre les deux, il ne s’est rien passé : l’élève a recopié une trace écrite propre, linéaire, et n’a jamais eu à décider ce qui était important, ce qui allait avec quoi, ni par où commencer. La carte mentale répond exactement à ce manque — à une condition que l’on oublie presque toujours : c’est **l’élève** qui doit la dessiner, pas l’enseignant qui doit la distribuer.
@@ -139,3 +140,4 @@ La carte mentale est un des rares outils qui perd sa valeur en étant donné tou
 - 🧩 [Adapter ses supports pour les élèves DYS](/article/adaptation-dys-ia/) — quand la carte doit être pré-tracée et les étiquettes lisibles.
 - 📝 [Réviser avec des fiches et un plan d’évaluation](/article/revision-fiches-plan-evaluation-ia/) — le prolongement naturel : transformer la carte en support de révision.
 - 🎯 [Auto-évaluation des élèves avec l’IA](/article/auto-evaluation-eleves-ia/) — la grille de critères « j’ai… » au service du regard de l’élève sur son travail.
+- ✏️ [Apprendre à apprendre : méthodes de travail au primaire](/article/apprendre-a-apprendre-primaire-ia/) — se poser des questions, expliquer, espacer : l’entraînement qui suit la carte.
