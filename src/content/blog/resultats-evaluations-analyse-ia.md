@@ -211,3 +211,4 @@ Analyser les résultats d’une évaluation ne doit rien à la magie : des chiff
 - 📝 [Fiches de révision et plan de révision avec l’IA](/article/revision-fiches-plan-evaluation-ia/) — préparer les élèves en amont de l’épreuve
 - 👥 [Organiser les groupes de besoin avec l’IA](/article/groupes-de-besoin-organisation-ia/) — Transformer vos priorités en ateliers organisés
 - 🤝 [Travail en équipe de cycle avec l’IA](/article/travail-equipe-cycle-ia/) — faire remonter l’analyse au conseil de cycle, données anonymisées.
+- 🪑 [Conseil des maîtres : préparer avec l’IA](/article/conseil-des-maitres-preparer-ia/) — la synthèse agrégée présentée en séance, sans aucun nom.

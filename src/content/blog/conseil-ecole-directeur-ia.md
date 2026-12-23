@@ -190,5 +190,6 @@ La règle tient en une ligne : vous fournissez un fond déjà anonymisé, l’IA
 - 📙 [Réunions et entretiens avec les parents : la méthode IA](/article/reunion-parents-ia/) — préparer les temps d’échange de la même façon.
 - 📙 [Courriers aux familles rédigés avec l’IA](/article/courriers-parents-ia/) — convocations et communications sans y passer la soirée.
 - 📙 [Analyser les résultats des évaluations avec l’IA](/article/resultats-evaluations-analyse-ia/) — transformer des données agrégées en décisions.
+- 🪑 [Conseil des maîtres : préparer, conduire et suivre avec l’IA](/article/conseil-des-maitres-preparer-ia/) — l’instance enseignante qui prépare les sujets du conseil d’école.
 
 *L’IA met en forme, vous décidez — et le conseil reste le vôtre.*

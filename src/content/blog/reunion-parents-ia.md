@@ -173,3 +173,4 @@ La réunion de rentrée n’est pas un examen : c’est la première rencontre d
 - 📘 [Communiquer avec les familles allophones](/article/communication-familles-allophones-ia/) — rendre le mémo et les supports accessibles à toutes les familles.
 - 🏆 [Carnet de réussites avec l’IA](/article/portfolio-reussites-ia/) — un support concret à feuilleter avec les familles
 - 📙 [Préparer un conseil d’école avec l’IA : le guide du directeur](/article/conseil-ecole-directeur-ia/) — ordre du jour, rapport et présentation sans y passer ses soirées.
+- 🪑 [Conseil des maîtres : préparer, conduire et suivre avec l’IA](/article/conseil-des-maitres-preparer-ia/) — ce qui se décide en équipe avant d’en informer les familles.

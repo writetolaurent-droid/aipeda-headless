@@ -144,3 +144,4 @@ Le travail d’équipe mérite mieux que des comptes rendus fantômes et des pro
 - 🤝 [Travailler avec son AESH : supports adaptés](/article/aesh-supports-adaptes-ia/) — coordonner les adultes autour d’un élève accompagné.
 - 📘 [Préparer ses cours avec l’IA : le guide complet](/article/preparer-ses-cours-ia-guide-complet/) — le pilier du cocon.
 - 🔍 [Préparer une séance observée avec l’IA](/article/observation-classe-ia/) — le regard externe qui alimente ensuite le conseil de cycle.
+- 🪑 [Préparer un conseil des maîtres avec l’IA](/article/conseil-des-maitres-preparer-ia/) — l’instance d’école : ordre du jour, relevé de décisions, suivi.
