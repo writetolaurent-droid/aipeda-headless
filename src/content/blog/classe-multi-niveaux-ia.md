@@ -186,3 +186,4 @@ La classe multi-niveaux demande ce qu’aucun outil ne fournit : une organisatio
 - 📙 [Exercices différenciés avec l’IA](/article/exercices-differencies-ia/) — décliner les exercices pour chaque niveau.
 - 📒 [Groupes de besoin : s’organiser avec l’IA](/article/groupes-de-besoin-organisation-ia/) — constituer et faire vivre ses groupes.
 - 📘 [Élèves rapides : complexifier avec l’IA](/article/eleves-rapides-complexification-ia/) — occuper les plus rapides avec du vrai travail.
+- 🗳️ [Préparer le conseil des maîtres avec l’IA](/article/conseil-des-maitres-preparer-ia/) — arbitrer entre niveaux et répartir les décloisonnements en séance.

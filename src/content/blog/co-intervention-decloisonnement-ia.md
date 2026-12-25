@@ -128,3 +128,4 @@ La co-intervention et le décloisonnement échouent rarement pour de bonnes rais
 - 🗓️ [Construire l'emploi du temps de sa classe avec l'IA](/article/emploi-du-temps-classe-ia/) — pour poser les créneaux de co-intervention dans un emploi du temps tenable.
 - 🧩 [Organiser des groupes de besoin avec l'IA](/article/groupes-de-besoin-organisation-ia/) — la logique de groupes que le décloisonnement vient élargir.
 - 📗 [Exercices différenciés avec l'IA](/article/exercices-differencies-ia/) — produire les supports de chaque groupe sans tripler le travail.
+- 🗳️ [Préparer le conseil des maîtres avec l'IA](/article/conseil-des-maitres-preparer-ia/) — faire valider les décloisonnements et leur suivi en conseil.

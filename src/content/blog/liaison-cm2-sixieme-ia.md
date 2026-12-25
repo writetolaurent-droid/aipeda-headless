@@ -202,3 +202,4 @@ L’IA propose, le prof dispose. Et le collègue de 6e reçoit enfin un dossier 
 - 📙 [Analyser les résultats des évaluations avec l’IA](/article/resultats-evaluations-analyse-ia/) — Passer des scores bruts aux besoins par domaine
 - 📙 [Rédiger les appréciations du livret scolaire avec l’IA](/article/appreciations-livret-scolaire-ia/) — Des formulations factuelles et bienveillantes, sous votre contrôle
 - 📙 [Préparer ses cours avec l’IA : le guide complet](/article/preparer-ses-cours-ia-guide-complet/) — Le guide pilier pour intégrer l’IA à votre préparation
+- 🗳️ [Préparer le conseil des maîtres avec l’IA](/article/conseil-des-maitres-preparer-ia/) — formaliser la liaison CM2-sixième dans un relevé de décisions.

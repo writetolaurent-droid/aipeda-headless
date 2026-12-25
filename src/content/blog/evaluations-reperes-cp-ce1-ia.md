@@ -187,3 +187,4 @@ Les transformer en actions, vite : constituer les premiers groupes de besoin sur
 - 🧩 [Organiser des groupes de besoin sans s’épuiser](/article/groupes-de-besoin-organisation-ia/) — constituer et faire vivre les groupes.
 - 🎯 [Les APC pilotées par l’IA](/article/apc-activites-pedagogiques-complementaires-ia/) — des données aux activités complémentaires.
 - ✅ [L’évaluation diagnostique en début d’année](/article/evaluation-diagnostique-ia/) — poser un point de départ fiable.
+- 🗳️ [Préparer le conseil des maîtres avec l’IA](/article/conseil-des-maitres-preparer-ia/) — porter les repères de fin de période à l’ordre du jour et garder trace des décisions.

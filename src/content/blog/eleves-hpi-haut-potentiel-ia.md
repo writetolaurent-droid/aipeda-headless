@@ -129,3 +129,4 @@ La différenciation des élèves à haut potentiel n'est pas un luxe réservé a
 - 🚀 [Gérer les élèves rapides : complexifier sans surcharger](/article/eleves-rapides-complexification-ia/) — l'angle complémentaire pour ceux qui finissent avant les autres.
 - 🗺️ [Plan de travail et ateliers autonomes](/article/plan-travail-ateliers-autonomes-ia/) — le cadre organisationnel où les fiches d'enrichissement prennent naturellement leur place.
 - 📘 [Préparer ses cours avec l'IA : le guide complet](/article/preparer-ses-cours-ia-guide-complet/) — la page pilier du cocon, pour installer votre workflow.
+- 🗳️ [Préparer le conseil des maîtres avec l'IA](/article/conseil-des-maitres-preparer-ia/) — porter les besoins particuliers à l'ordre du jour sans exposer l'élève.

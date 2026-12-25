@@ -95,3 +95,4 @@ L’élection des délégués mérite mieux qu’un bulletin de vote photocopié
 - 🤝 [Règlement de classe et climat positif avec l’IA](/article/reglement-classe-climat-ia/) — le cadre de classe dans lequel les délégués trouvent leur place.
 - 🏛️ [Séances EMC avec l’IA](/article/emc-seances-ia/) — l’élection des délégués comme situation démocratique du programme.
 - 🎓 [Préparer le conseil d’école avec l’IA](/article/conseil-ecole-directeur-ia/) — l’autre instance de représentation, côté direction.
+- 🗳️ [Préparer le conseil des maîtres avec l’IA](/article/conseil-des-maitres-preparer-ia/) — l’instance où se décident les suites concrètes des propositions des délégués.

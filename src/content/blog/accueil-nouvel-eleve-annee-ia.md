@@ -125,3 +125,4 @@ Accueillir un élève en cours d’année, c’est courir sur trois fronts en m�
 - ✅ [Évaluation diagnostique avec l’IA](/article/evaluation-diagnostique-ia/) — situer les élèves sans les étiqueter.
 - 🤝 [Tutorat entre pairs avec l’IA](/article/tutorat-entre-pairs-ia/) — cadrer le binôme d’accueil qui reçoit le nouvel élève.
 - 🗣️ [Communiquer avec les familles allophones](/article/communication-familles-allophones-ia/) — traduire et adapter le premier contact.
+- 🗳️ [Préparer le conseil des maîtres avec l’IA](/article/conseil-des-maitres-preparer-ia/) — inscrire l’accueil de l’élève arrivant à l’ordre du jour et suivre les décisions.
