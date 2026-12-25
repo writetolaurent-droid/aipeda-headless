@@ -3,6 +3,7 @@ title: "La Semaine des mathématiques : en faire un levier, pas une vitrine"
 description: "Cinq problèmes, cinq jours, quatre ateliers : préparer la Semaine des mathématiques avec l’IA sans y passer trois week-ends."
 category: "Préparer"
 pubDate: 2026-12-09
+updatedDate: 2026-12-25
 ---
 
 Chaque année, à la mi-mars, un message arrive dans la boîte de l’école. Il annonce la Semaine des mathématiques, avec un thème national et une invitation à « mettre en valeur les mathématiques ». Deux réactions se partagent alors les salles des maîtres : ceux qui ressortent l’affiche de l’an dernier et colorient des figures géométriques un vendredi après-midi, et ceux qui ne font rien du tout parce que le programme est déjà serré et que la semaine tombe en plein milieu d’une période chargée.
@@ -144,4 +145,5 @@ Deux ressources prolongent naturellement ce rituel : la construction de situatio
 - 📗 [Calcul mental : fiches et séries graduées avec l’IA](/article/calcul-mental-ia/) — l’autre versant, celui des procédures rapides.
 - 🎲 [Jeux pédagogiques papier avec l’IA](/article/jeux-pedagogiques-papier-ia/) — transformer un atelier d’entraînement en jeu de plateau.
 - 🎯 [Groupes de besoin : organiser la différenciation avec l’IA](/article/groupes-de-besoin-organisation-ia/) — si vous préférez différencier par groupe plutôt que par aide.
+- 🤲 [Travailler avec l’ATSEM : préparer, répartir, ajuster](/article/atsem-collaboration-maternelle-ia/) — le brief d’atelier et la répartition des rôles sur un créneau rotatif.
 - 🧩 [Créer des exercices différenciés avec l’IA](/article/exercices-differencies-ia/) — la logique des trois niveaux appliquée aux exercices classiques.

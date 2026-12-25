@@ -3,6 +3,7 @@ title: "Le 100e jour d’école : monter un projet qui compte vraiment"
 description: "Compteur de jours, collections de 100, ateliers tournants : comment préparer le 100e jour d’école avec l’IA, sans tomber dans la journée d’animation."
 category: "Préparer"
 pubDate: 2026-12-03
+updatedDate: 2026-12-25
 ---
 
 Chaque matin, dans des milliers de classes, une paille de plus dans le pot des unités, un élastique autour de dix pailles, un chiffre écrit au tableau. Puis, vers la fin du mois de novembre, le rituel s’étiole : on saute un jour, on rattrape en fin de semaine, on finit par ne plus y penser. Le compteur meurt avant d’avoir servi à quelque chose.
@@ -129,4 +130,5 @@ Ce qui reste de la journée, au fond, ce n’est pas la couronne de papier. C’
 - 🧮 [Calcul mental : construire des automatismes sans saturation](/article/calcul-mental-ia/) — les cartes-défis « 100 » s’insèrent directement dans une progression de calcul mental.
 - 👥 [Groupes de besoin et organisation des ateliers](/article/groupes-de-besoin-organisation-ia/) — la structure de rotation à réutiliser pour la matinée du 100e jour.
 - 🖼️ [Affichage de classe et affiches pédagogiques](/article/affichage-classe-affiches-ia/) — concevoir le compteur et le mur des 100 de façon lisible à trois mètres.
+- 🤲 [Travailler avec l’ATSEM : préparer, répartir, ajuster](/article/atsem-collaboration-maternelle-ia/) — brief d’atelier, point hebdomadaire et plan B en cas d’absence.
 - ✉️ [Courriers aux parents : les messages qui passent](/article/courriers-parents-ia/) — la méthode générale derrière le mot aux familles du 100e jour.
